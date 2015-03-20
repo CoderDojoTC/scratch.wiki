@@ -1,20 +1,16 @@
-###Intro to Scratch -- 5 things for new (and experienced) mentors to try out.
-
 Scratch is a powerful but easy-to-use, “drag-and-drop” programming language developed at the MIT Media Lab that enables kids to create animations, games, puzzles, digital art and interactive stories.
 
 Here are a few things to know about and try out before you come to CoderDojoTC to mentor Scratch.  These are also good things to show the young coders at CoderDojoTC.
 
-Go to the Scratch website, accessible in any browser:  [https://scratch.mit.edu/](https://scratch.mit.edu/)
+- **Scratch website** Go to the Scratch website, accessible in any browser:  [https://scratch.mit.edu/](https://scratch.mit.edu/)
 
-If you are new to Scratch, watch the 97 second video in the box on the right side of the page.
+- **Video** If you are new to Scratch, watch the 97 second video in the box on the right side of the page.
 
-Make a Scratch account by clicking on "Join Scratch" in the blue-grey menu bar on the top of the page, toward the right side.   We strongly encourage kids to have a Scratch account to save and share their work, and you will need to know how to help many of them set up their accounts. 
+- **Account** Make a Scratch account by clicking on "Join Scratch" in the blue-grey menu bar on the top of the page, toward the right side.   We strongly encourage kids to have a Scratch account to save and share their work, and you will need to know how to help many of them set up their accounts. 
 
-Now click "Create" in the blue-grey menu bar, or just click on the Scratch cat and green circle that says "Try it Out."
+- Now click "Create" in the blue-grey menu bar, or just click on the Scratch cat and green circle that says "Try it Out."  Way over to your right is a short step-by-step tutorial called "Getting Started With Scratch."   Highly recommended for new mentors and for new kids; do try it out.  Now would be a good time.
 
-Way over to your right is a short step-by-step tutorial called "Getting Started With Scratch."   Highly recommended for new mentors and for new kids; do try it out.  
-
-Above the tutorial, there's a small white menu bar with an "X" on the left side (that hides the tutorial to give you more room for your blocks of code)  and a small house icon with the words "All Tips" on the right side.    
+- Above the tutorial, there's a small white menu bar with an "X" on the left side (that hides the tutorial to give you more room for your blocks of code)  and a small house icon with the words "All Tips" on the right side.    
 
 Click on "All Tips."  This takes you to a wealth of excellent information including step-by-step guides like the one you just did, descriptions of each set of blocks, and how-tos about things you might like to try.  You don't need to go through all this material before you come to mentor for the first time, but be aware that it is there and dip into it by yourself or with the CoderDojoTC kids.
 
