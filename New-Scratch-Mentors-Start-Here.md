@@ -14,6 +14,8 @@ Here are a few things to know about and try out before you come to CoderDojoTC t
 
 - **Save It**   It's also good to know how to make a title (in the menu bar above the "Stage") and how to Save your program (click the word "Save" at the far right of the top grey menu bar.)   The Scratch logo on the far left of the grey menu bar will take you back to the original home page.
 
+- **Starter Projects**  Many kids enjoy looking at existing projects and making mods to them.  There's a great collection of "Starter Projects" [here](http://scratch.mit.edu/starter_projects/) and you can see the actual code used by clicking on the blue "See Inside" button on the far right. After you've done that, you can click on the orange "Remix" button (far right) to get your own copy of that project to modify.  Note: To navigate to the Starter projects from the Create screen, first click the Scratch logo (far left of the grey menu bar.)   Then click on "Help" (middle of blue-grey menu bar.)   Then click on "Explore these Starter Projects" (under the middle square.)
+
 **Happy mentoring!**   
 
 Contact hello@CoderDojoTC.org if there are other tips you'd like to share with the Scratch mentors.
